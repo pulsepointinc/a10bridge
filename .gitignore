@@ -3,6 +3,7 @@ pkg/*
 .vscode/*
 src/a10bridge/debug
 src/a10bridge/vendor
+src/a10bridge/a10bridge
 config.yaml
 src/a10bridge/testing/sample.out
 a10Bridge.code-workspace
